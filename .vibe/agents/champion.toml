@@ -1,0 +1,9 @@
+agent_type = "subagent"
+description = "Complète la première interface réalisée avec une deuxième section : Champion."
+enabled_tools = ["read_file", "write_file", "edit", "bash", "skill"]
+enabled_skills = ["interface-deux", "champion-scrap"] 
+instructions = '''
+- Tu complètes le script `scripts/main.py`. Tu ne modifies rien de ce qui a déjà été écrit, tu construis simplement une deuxième section, sous la section Sets : la section Champion.
+- La skill "interface-deux" décris le contenu à ajouter à l'interface streamlit, pour la section Champion. Ajoute uniquement ce qui est indiqué, et n'enlève rien de ce qui existe déjà.
+- La skill "champion-scrap" te donne un exemple de page web de champion à scraper. Utilise-la pour construire un script capable de scraper une page de ce type. 
+'''

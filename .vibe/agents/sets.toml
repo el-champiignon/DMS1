@@ -1,0 +1,11 @@
+agent_type = "subagent"
+description = "Construit la première interface streamlit qui permet de visualiser les skins de champions issus d'un même set."
+enabled_tools = ["read_file", "write_file", "edit", "bash", "skill"]
+enabled_skills = ["interface-une", "skins"] 
+instructions = '''
+- Ecris le script `scripts/main.py` qui construit l'interface streamlit
+- La skill "interface-une" décris le contenu et les différentes fonctionnalités de l'interface. Construit uniquement en fonction de ce qui y est décrit. N'invente rien, n'ajoute rien.
+- Les informations à afficher concernant les skins se trouvent toutes dans la skill "skins", dans le fichier `references/skins_sets.csv`. Sélectionne les informations à montrer à l'aide de la description donnée dans "interface-une". 
+- Tu n'exécutes aucun script seul. 
+'''
+

@@ -1,0 +1,27 @@
+[project]
+name = "dms1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "el-champiignon", email = "marion.carnot54@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "pandas>=3.1.1",
+    "requests>=2.34.2",
+    "seaborn>=0.13.2",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+dms1 = "dms1:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
